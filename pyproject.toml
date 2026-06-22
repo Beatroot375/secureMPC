@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mbfin"
+version = "0.1.0"
+description = "Privacy-preserving federated learning simulation for financial fraud detection."
+requires-python = ">=3.10"
+dependencies = [
+    "cryptography",
+    "grpcio",
+    "grpcio-tools",
+    "httpx",
+    "numpy",
+    "pandas",
+    "psycopg2-binary",
+    "pydantic",
+    "pydantic-settings",
+    "PyYAML",
+    "rich",
+    "scikit-learn",
+    "SQLAlchemy",
+    "structlog",
+    "torch",
+]
+
+[project.scripts]
+mbfin-server = "mbfin.server.main:main"

@@ -1,0 +1,15 @@
+grpcio
+grpcio-tools
+cryptography
+httpx
+numpy
+pandas
+psycopg2-binary
+pydantic
+pydantic-settings
+PyYAML
+rich
+scikit-learn
+SQLAlchemy
+structlog
+torch
