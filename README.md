@@ -39,8 +39,20 @@ python -m mbfin.server.main --tls
 
 ## Run The Simulation
 
-The repo now uses the Indian banking transaction dataset at
-`data/indian_banking_transactions.csv`:
+The repo expects the Indian banking transaction dataset at
+`data/indian_banking_transactions.csv`.
+
+Download it here:
+https://www.kaggle.com/datasets/belbino/indian-banking-transactions-20192024
+
+After downloading, place the CSV in the top-level `data/` directory with this
+exact filename:
+
+```text
+data/indian_banking_transactions.csv
+```
+
+Then run the simulation:
 
 ```bash
 python - <<'PY'
